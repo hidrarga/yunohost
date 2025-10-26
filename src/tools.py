@@ -19,6 +19,7 @@
 #
 
 import os
+import pkgutil
 import pwd
 import re
 import subprocess
@@ -26,8 +27,6 @@ import time
 from importlib import import_module
 from logging import getLogger
 from typing import TYPE_CHECKING, Any, Callable, Literal, cast
-import pkgutil
-from pathlib import Path
 
 from moulinette import Moulinette, m18n
 from packaging import version
